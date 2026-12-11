@@ -18,14 +18,11 @@ Learn Japanese through song lyrics. The lyrics read along as the song plays, any
 
 For Mac, Windows, Linux, Android, iPhone and iPad, and the web.
 
-<details>
-<summary>Install with Homebrew</summary>
+On a Mac, with Homebrew:
 
 ```bash
 brew tap ekobia/utanabi && brew trust ekobia/utanabi && brew install --cask ekobia/utanabi/utanabi
 ```
-
-</details>
 
 <br>
 
