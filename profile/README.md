@@ -21,7 +21,7 @@ For Mac, Windows, Linux, Android, iPhone and iPad, and the web.
 On a Mac, with Homebrew:
 
 ```bash
-brew tap ekobia/utanabi && brew trust ekobia/utanabi && brew install --cask ekobia/utanabi/utanabi
+brew install --cask ekobia/utanabi/utanabi
 ```
 
 <br>
